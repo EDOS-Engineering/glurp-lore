@@ -24,3 +24,11 @@ Fan lore is welcome. Pull up a stool.
 3. Open a pull request with a short description of what you added.
 
 By contributing, you agree that your text is licensed under CC BY 4.0, as described in [LICENSE](LICENSE). The brand assets noted there remain with EDOS LLC.
+
+## Source code comments
+
+Humans and agents write self-documenting code. Use clear names and small,
+focused functions instead of adding comments that only explain the code.
+This convention applies only to new, inert source comments. Keep existing
+comments in place. Preserve and add annotations when an interpreter, parser,
+or tool relies on them, including build directives, lint pragmas, and CI markers.
